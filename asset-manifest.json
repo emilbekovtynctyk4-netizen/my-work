@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/my-work/static/css/main.f855e6bc.css",
+    "main.js": "/my-work/static/js/main.3c196f0b.js",
+    "static/media/japan.webp": "/my-work/static/media/japan.d3f0a34eac25a47ee53a.webp",
+    "static/media/korea.jpg": "/my-work/static/media/korea.bb3940629c6cc8ba7221.jpg",
+    "static/media/china.jpg": "/my-work/static/media/china.b36c83e309eb526ace62.jpg",
+    "static/media/italy.jpg": "/my-work/static/media/italy.939855b3fc6ceb1d3b57.jpg",
+    "index.html": "/my-work/index.html",
+    "main.f855e6bc.css.map": "/my-work/static/css/main.f855e6bc.css.map",
+    "main.3c196f0b.js.map": "/my-work/static/js/main.3c196f0b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.3c196f0b.js"
+  ]
+}
